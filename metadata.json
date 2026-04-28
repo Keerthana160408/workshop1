@@ -1,0 +1,6 @@
+{
+  "name": "NEON_PULSE_SYS",
+  "description": "CRITICAL_SYSTEM_ERROR: Snake.exe has merged with AUDIO_KERNEL. Visual integrity compromised. Proceed with caution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
